@@ -1,0 +1,415 @@
+{
+  "INV": {
+    "cell": "INV",
+    "transistors": 2,
+    "width_nm": 486,
+    "height_nm": 1056,
+    "area_um2": 0.513216,
+    "m4_tracks": 4,
+    "ports_nm": {
+      "VSS": [
+        27,
+        876
+      ],
+      "VDD": [
+        81,
+        924
+      ],
+      "Y": [
+        189,
+        972
+      ],
+      "A": [
+        243,
+        1020
+      ]
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "NAND2": {
+    "cell": "NAND2",
+    "transistors": 4,
+    "width_nm": 756,
+    "height_nm": 1104,
+    "area_um2": 0.834624,
+    "m4_tracks": 5,
+    "ports_nm": {
+      "VSS": [
+        27,
+        876
+      ],
+      "VDD": [
+        81,
+        924
+      ],
+      "Y": [
+        189,
+        1020
+      ],
+      "A": [
+        243,
+        1068
+      ],
+      "B": [
+        513,
+        1068
+      ]
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "NOR2": {
+    "cell": "NOR2",
+    "transistors": 4,
+    "width_nm": 756,
+    "height_nm": 1104,
+    "area_um2": 0.834624,
+    "m4_tracks": 5,
+    "ports_nm": {
+      "VSS": [
+        27,
+        876
+      ],
+      "VDD": [
+        81,
+        924
+      ],
+      "Y": [
+        189,
+        972
+      ],
+      "A": [
+        243,
+        1020
+      ],
+      "B": [
+        513,
+        1068
+      ]
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "NOR3": {
+    "cell": "NOR3",
+    "transistors": 6,
+    "width_nm": 1026,
+    "height_nm": 1152,
+    "area_um2": 1.181952,
+    "m4_tracks": 6,
+    "ports_nm": {
+      "VSS": [
+        27,
+        876
+      ],
+      "VDD": [
+        81,
+        924
+      ],
+      "Y": [
+        189,
+        972
+      ],
+      "A": [
+        243,
+        1020
+      ],
+      "B": [
+        513,
+        1068
+      ],
+      "C": [
+        783,
+        1020
+      ]
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "XNOR2": {
+    "cell": "XNOR2",
+    "transistors": 12,
+    "width_nm": 1836,
+    "height_nm": 1248,
+    "area_um2": 2.291328,
+    "m4_tracks": 8,
+    "ports_nm": {
+      "VSS": [
+        27,
+        876
+      ],
+      "VDD": [
+        81,
+        924
+      ],
+      "A": [
+        243,
+        1020
+      ],
+      "B": [
+        513,
+        1116
+      ],
+      "Y": [
+        729,
+        1212
+      ]
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "AOI211": {
+    "cell": "AOI211",
+    "transistors": 8,
+    "width_nm": 1296,
+    "height_nm": 1200,
+    "area_um2": 1.5552,
+    "m4_tracks": 7,
+    "ports_nm": {
+      "VSS": [
+        27,
+        876
+      ],
+      "VDD": [
+        81,
+        924
+      ],
+      "Y": [
+        189,
+        1020
+      ],
+      "A": [
+        243,
+        1068
+      ],
+      "B": [
+        513,
+        1068
+      ],
+      "C": [
+        783,
+        972
+      ],
+      "D": [
+        1053,
+        1116
+      ]
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "TIELO": {
+    "cell": "TIELO",
+    "transistors": 2,
+    "width_nm": 486,
+    "height_nm": 1104,
+    "area_um2": 0.536544,
+    "m4_tracks": 5,
+    "ports_nm": {
+      "VSS": [
+        27,
+        876
+      ],
+      "VDD": [
+        81,
+        924
+      ],
+      "Y": [
+        189,
+        972
+      ]
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "FA_MIRROR": {
+    "cell": "FA_MIRROR",
+    "transistors": 24,
+    "width_nm": 3456,
+    "height_nm": 1296,
+    "area_um2": 4.478976,
+    "m4_tracks": 9,
+    "ports_nm": {
+      "VSS": [
+        27,
+        876
+      ],
+      "VDD": [
+        81,
+        924
+      ],
+      "A": [
+        243,
+        1020
+      ],
+      "B": [
+        513,
+        1116
+      ],
+      "CON": [
+        729,
+        1164
+      ],
+      "C": [
+        783,
+        972
+      ],
+      "SN": [
+        2349,
+        1260
+      ]
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "MULT2": {
+    "cell": "MULT2",
+    "transistors": 22,
+    "width_nm": 3186,
+    "height_nm": 1296,
+    "area_um2": 4.129056,
+    "m4_tracks": 9,
+    "ports_nm": {
+      "VSS": [
+        27,
+        876
+      ],
+      "VDD": [
+        81,
+        924
+      ],
+      "A0": [
+        243,
+        1068
+      ],
+      "B0": [
+        513,
+        1068
+      ],
+      "P0": [
+        729,
+        972
+      ],
+      "A1": [
+        1053,
+        1068
+      ],
+      "B1": [
+        1323,
+        1164
+      ],
+      "P1": [
+        2619,
+        972
+      ]
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "RELU": {
+    "cell": "RELU",
+    "transistors": 14,
+    "width_nm": 2106,
+    "height_nm": 1248,
+    "area_um2": 2.628288,
+    "m4_tracks": 8,
+    "ports_nm": {
+      "VSS": [
+        27,
+        876
+      ],
+      "VDD": [
+        81,
+        924
+      ],
+      "Z1": [
+        189,
+        972
+      ],
+      "NZ_CON": [
+        243,
+        1020
+      ],
+      "NG_S": [
+        513,
+        1116
+      ],
+      "NG_C": [
+        783,
+        1068
+      ],
+      "Z0": [
+        999,
+        972
+      ],
+      "NZ_SN": [
+        1593,
+        1020
+      ]
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "NEURON": {
+    "cell": "NEURON",
+    "transistors": 112,
+    "width_nm": 15336,
+    "height_nm": 1440,
+    "area_um2": 22.08384,
+    "m4_tracks": 12,
+    "ports_nm": {
+      "VSS": [
+        27,
+        876
+      ],
+      "VDD": [
+        81,
+        924
+      ],
+      "X0_0": [
+        243,
+        1068
+      ],
+      "W0_0": [
+        513,
+        1068
+      ],
+      "X0_1": [
+        1053,
+        1116
+      ],
+      "W0_1": [
+        1323,
+        1212
+      ],
+      "X1_0": [
+        3213,
+        1164
+      ],
+      "W1_0": [
+        3483,
+        1164
+      ],
+      "X1_1": [
+        4023,
+        1212
+      ],
+      "W1_1": [
+        4293,
+        1308
+      ],
+      "B_0": [
+        6183,
+        1212
+      ],
+      "B_1": [
+        9423,
+        1020
+      ],
+      "Z1": [
+        13149,
+        1068
+      ],
+      "Z0": [
+        13959,
+        1068
+      ],
+      "Z2": [
+        15039,
+        972
+      ]
+    },
+    "verification": "Generated; DRC/LVS required"
+  }
+}
