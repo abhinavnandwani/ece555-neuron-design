@@ -2,7 +2,7 @@
 
 Group 20: Arihan Yadav, Abhinav Nandwani, Jackson Ryan. December 1, 2026.
 
-- [December 4 report edition](https://github.com/abhinavnandwani/ece555-neuron-design/blob/522c06d081b0de0ff667534d1d63fa14d2650b8c/milestones/ms2/Group20_ECE555_Milestone2_final.pdf)
+- [December 4 report edition](Group20_ECE555_Milestone2_final.pdf)
 - [December 1 baseline report](Group20_ECE555_Milestone2.pdf)
 - [Supporting ZIP](ECE555_Milestone2_Supporting_Files.zip): Cadence library, GDS, CDL, DRC/LVS reports, extraction files, HSPICE results, figures and scripts
 - [Extracted RC netlist](netlist/NEURON.pex.netlist)

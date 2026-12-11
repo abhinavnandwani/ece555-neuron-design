@@ -4,7 +4,7 @@ Fall 2026 ECE555 design project: design, verify, lay out, and optimize a single 
 
 ## Milestone 2 report and files
 
-The [December 4 Milestone 2 report](https://github.com/abhinavnandwani/ece555-neuron-design/blob/522c06d081b0de0ff667534d1d63fa14d2650b8c/milestones/ms2/Group20_ECE555_Milestone2_final.pdf) covers the layout of the 112-transistor MS1 neuron. All eleven cells pass DRC/LVS, and schematic and extracted simulations pass all 243 legal states at 0.9 V. The [supporting files](milestones/ms2/README.md) include the GDS, extracted RC netlist, simulation results and source scripts.
+The [December 4 Milestone 2 report](milestones/ms2/Group20_ECE555_Milestone2_final.pdf) covers the layout of the 112-transistor MS1 neuron. All eleven cells pass DRC/LVS, and schematic and extracted simulations pass all 243 legal states at 0.9 V. The [supporting files](milestones/ms2/README.md) include the GDS, extracted RC netlist, simulation results and source scripts.
 
 The layout area is 22.08384 µm². For the selected worst-case schematic input, the 0.25 ps timestep runs give 39.735 ps before extraction and 142.122 ps after extraction. A full extracted timing sweep remains to be done. These measurements use ideal PWL inputs; the older experiments below use input-driver inverters.
 
