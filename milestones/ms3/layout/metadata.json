@@ -1,0 +1,893 @@
+{
+  "INV": {
+    "cell": "INV",
+    "transistors": 2,
+    "width_nm": 432,
+    "height_nm": 768,
+    "area_um2": 0.331776,
+    "m4_tracks": 4,
+    "ports_nm": {
+      "Y": [
+        171,
+        588
+      ],
+      "A": [
+        207,
+        684
+      ],
+      "VSS": [
+        27,
+        636
+      ],
+      "VDD": [
+        81,
+        732
+      ]
+    },
+    "placement": {
+      "initial_cost_nm": 126,
+      "final_cost_nm": 126
+    },
+    "pair_order": [
+      "MN0"
+    ],
+    "net_tracks": {
+      "Y": 0,
+      "A": 2,
+      "VSS": 1,
+      "VDD": 3
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "NAND2": {
+    "cell": "NAND2",
+    "transistors": 4,
+    "width_nm": 648,
+    "height_nm": 816,
+    "area_um2": 0.528768,
+    "m4_tracks": 5,
+    "ports_nm": {
+      "B": [
+        207,
+        684
+      ],
+      "Y": [
+        297,
+        636
+      ],
+      "A": [
+        423,
+        684
+      ],
+      "VSS": [
+        27,
+        732
+      ],
+      "VDD": [
+        81,
+        780
+      ]
+    },
+    "placement": {
+      "initial_cost_nm": 594,
+      "final_cost_nm": 396,
+      "original_pair_indices": [
+        1,
+        0
+      ]
+    },
+    "pair_order": [
+      "MN1",
+      "MN0"
+    ],
+    "net_tracks": {
+      "n1": 0,
+      "B": 2,
+      "Y": 1,
+      "A": 2,
+      "VSS": 3,
+      "VDD": 4
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "NOR2": {
+    "cell": "NOR2",
+    "transistors": 4,
+    "width_nm": 648,
+    "height_nm": 816,
+    "area_um2": 0.528768,
+    "m4_tracks": 5,
+    "ports_nm": {
+      "Y": [
+        171,
+        588
+      ],
+      "B": [
+        207,
+        684
+      ],
+      "A": [
+        423,
+        684
+      ],
+      "VSS": [
+        27,
+        636
+      ],
+      "VDD": [
+        81,
+        732
+      ]
+    },
+    "placement": {
+      "initial_cost_nm": 522,
+      "final_cost_nm": 468,
+      "original_pair_indices": [
+        1,
+        0
+      ]
+    },
+    "pair_order": [
+      "MN1",
+      "MN0"
+    ],
+    "net_tracks": {
+      "Y": 0,
+      "B": 2,
+      "p1": 4,
+      "A": 2,
+      "VSS": 1,
+      "VDD": 3
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "NOR3": {
+    "cell": "NOR3",
+    "transistors": 6,
+    "width_nm": 864,
+    "height_nm": 864,
+    "area_um2": 0.746496,
+    "m4_tracks": 6,
+    "ports_nm": {
+      "Y": [
+        171,
+        588
+      ],
+      "A": [
+        207,
+        684
+      ],
+      "B": [
+        423,
+        684
+      ],
+      "C": [
+        639,
+        636
+      ],
+      "VSS": [
+        27,
+        780
+      ],
+      "VDD": [
+        81,
+        828
+      ]
+    },
+    "placement": {
+      "initial_cost_nm": 918,
+      "final_cost_nm": 918,
+      "original_pair_indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    "pair_order": [
+      "MN0",
+      "MN1",
+      "MN2"
+    ],
+    "net_tracks": {
+      "Y": 0,
+      "A": 2,
+      "p1": 1,
+      "B": 2,
+      "p2": 3,
+      "C": 1,
+      "VSS": 4,
+      "VDD": 5
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "XNOR2": {
+    "cell": "XNOR2",
+    "transistors": 12,
+    "width_nm": 1512,
+    "height_nm": 1008,
+    "area_um2": 1.524096,
+    "m4_tracks": 9,
+    "ports_nm": {
+      "B": [
+        207,
+        684
+      ],
+      "Y": [
+        729,
+        780
+      ],
+      "A": [
+        1071,
+        876
+      ],
+      "VSS": [
+        27,
+        924
+      ],
+      "VDD": [
+        81,
+        972
+      ]
+    },
+    "placement": {
+      "initial_cost_nm": 4554,
+      "final_cost_nm": 3168,
+      "original_pair_indices": [
+        1,
+        3,
+        5,
+        4,
+        2,
+        0
+      ]
+    },
+    "pair_order": [
+      "MN5",
+      "MN1",
+      "MN3",
+      "MN2",
+      "MN0",
+      "MN4"
+    ],
+    "net_tracks": {
+      "BN": 0,
+      "B": 2,
+      "n1": 1,
+      "p1": 0,
+      "n2": 3,
+      "Y": 4,
+      "AN": 5,
+      "A": 6,
+      "VSS": 7,
+      "VDD": 8
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "AOI211": {
+    "cell": "AOI211",
+    "transistors": 8,
+    "width_nm": 1080,
+    "height_nm": 912,
+    "area_um2": 0.98496,
+    "m4_tracks": 7,
+    "ports_nm": {
+      "B": [
+        207,
+        684
+      ],
+      "Y": [
+        297,
+        636
+      ],
+      "A": [
+        423,
+        684
+      ],
+      "D": [
+        639,
+        588
+      ],
+      "C": [
+        855,
+        732
+      ],
+      "VSS": [
+        27,
+        828
+      ],
+      "VDD": [
+        81,
+        876
+      ]
+    },
+    "placement": {
+      "initial_cost_nm": 1764,
+      "final_cost_nm": 1422,
+      "original_pair_indices": [
+        1,
+        0,
+        3,
+        2
+      ]
+    },
+    "pair_order": [
+      "MN1",
+      "MN0",
+      "MN3",
+      "MN2"
+    ],
+    "net_tracks": {
+      "n1": 0,
+      "B": 2,
+      "p2": 4,
+      "Y": 1,
+      "A": 2,
+      "D": 0,
+      "p1": 2,
+      "C": 3,
+      "VSS": 5,
+      "VDD": 6
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "TIELO": {
+    "cell": "TIELO",
+    "transistors": 2,
+    "width_nm": 432,
+    "height_nm": 768,
+    "area_um2": 0.331776,
+    "m4_tracks": 4,
+    "ports_nm": {
+      "Y": [
+        171,
+        588
+      ],
+      "VSS": [
+        27,
+        636
+      ],
+      "VDD": [
+        81,
+        732
+      ]
+    },
+    "placement": {
+      "initial_cost_nm": 90,
+      "final_cost_nm": 90
+    },
+    "pair_order": [
+      "MN0"
+    ],
+    "net_tracks": {
+      "Y": 0,
+      "h": 2,
+      "VSS": 1,
+      "VDD": 3
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "FA_MIRROR": {
+    "cell": "FA_MIRROR",
+    "transistors": 24,
+    "width_nm": 2808,
+    "height_nm": 1056,
+    "area_um2": 2.965248,
+    "m4_tracks": 10,
+    "ports_nm": {
+      "B": [
+        207,
+        684
+      ],
+      "A": [
+        423,
+        732
+      ],
+      "CON": [
+        819,
+        876
+      ],
+      "C": [
+        1071,
+        780
+      ],
+      "SN": [
+        1899,
+        828
+      ],
+      "VSS": [
+        27,
+        972
+      ],
+      "VDD": [
+        81,
+        1020
+      ]
+    },
+    "placement": {
+      "initial_cost_nm": 12708,
+      "final_cost_nm": 12564,
+      "original_pair_indices": [
+        1,
+        0,
+        4,
+        3,
+        2,
+        5,
+        7,
+        6,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "pair_order": [
+      "MN1",
+      "MN0",
+      "MN4",
+      "MN3",
+      "MN2",
+      "MN5",
+      "MN7",
+      "MN6",
+      "MN8",
+      "MN9",
+      "MN10",
+      "MN11"
+    ],
+    "net_tracks": {
+      "g1": 0,
+      "B": 2,
+      "h1": 1,
+      "A": 3,
+      "g2": 4,
+      "h2": 5,
+      "CON": 6,
+      "C": 4,
+      "g3": 0,
+      "h3": 1,
+      "SN": 5,
+      "g4": 0,
+      "h4": 1,
+      "g5": 7,
+      "h5": 0,
+      "VSS": 8,
+      "VDD": 9
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "MULT2": {
+    "cell": "MULT2",
+    "transistors": 22,
+    "width_nm": 2592,
+    "height_nm": 1008,
+    "area_um2": 2.612736,
+    "m4_tracks": 9,
+    "ports_nm": {
+      "B0": [
+        207,
+        684
+      ],
+      "A0": [
+        423,
+        684
+      ],
+      "P0": [
+        603,
+        588
+      ],
+      "B1": [
+        855,
+        684
+      ],
+      "A1": [
+        1503,
+        828
+      ],
+      "P1": [
+        2115,
+        732
+      ],
+      "VSS": [
+        27,
+        924
+      ],
+      "VDD": [
+        81,
+        972
+      ]
+    },
+    "placement": {
+      "initial_cost_nm": 7776,
+      "final_cost_nm": 6444,
+      "original_pair_indices": [
+        1,
+        0,
+        2,
+        4,
+        6,
+        8,
+        5,
+        7,
+        3,
+        10,
+        9
+      ]
+    },
+    "pair_order": [
+      "I0__MN1",
+      "I0__MN0",
+      "I1__MN0",
+      "I2__MN5",
+      "I2__MN1",
+      "I2__MN3",
+      "I2__MN0",
+      "I2__MN2",
+      "I2__MN4",
+      "I3__MN1",
+      "I3__MN0"
+    ],
+    "net_tracks": {
+      "I0__n1": 0,
+      "B0": 2,
+      "n0": 1,
+      "A0": 2,
+      "P0": 0,
+      "I2__BN": 0,
+      "B1": 2,
+      "I2__n1": 3,
+      "I2__p1": 0,
+      "I2__n2": 4,
+      "xn": 2,
+      "A1": 5,
+      "I2__AN": 6,
+      "P1": 3,
+      "I3__p1": 0,
+      "VSS": 7,
+      "VDD": 8
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "RELU": {
+    "cell": "RELU",
+    "transistors": 14,
+    "width_nm": 1728,
+    "height_nm": 1008,
+    "area_um2": 1.741824,
+    "m4_tracks": 9,
+    "ports_nm": {
+      "Z1": [
+        171,
+        588
+      ],
+      "NZ_CON": [
+        207,
+        684
+      ],
+      "Z0": [
+        387,
+        828
+      ],
+      "NG_S": [
+        639,
+        876
+      ],
+      "NG_C": [
+        1071,
+        636
+      ],
+      "NZ_SN": [
+        1503,
+        588
+      ],
+      "VSS": [
+        27,
+        924
+      ],
+      "VDD": [
+        81,
+        972
+      ]
+    },
+    "placement": {
+      "initial_cost_nm": 7002,
+      "final_cost_nm": 5562,
+      "original_pair_indices": [
+        0,
+        3,
+        4,
+        1,
+        2,
+        6,
+        5
+      ]
+    },
+    "pair_order": [
+      "I0__MN0",
+      "I1__MN0",
+      "I1__MN1",
+      "I0__MN1",
+      "I0__MN2",
+      "I1__MN3",
+      "I1__MN2"
+    ],
+    "net_tracks": {
+      "Z1": 0,
+      "NZ_CON": 2,
+      "I0__p1": 1,
+      "I1__n1": 3,
+      "Z0": 5,
+      "I1__p2": 4,
+      "NG_S": 6,
+      "I0__p2": 3,
+      "NG_C": 1,
+      "I1__p1": 3,
+      "NZ_SN": 0,
+      "VSS": 7,
+      "VDD": 8
+    },
+    "verification": "Generated; DRC/LVS required"
+  },
+  "NEURON": {
+    "cell": "NEURON",
+    "transistors": 112,
+    "width_nm": 12312,
+    "height_nm": 1200,
+    "area_um2": 14.7744,
+    "m4_tracks": 13,
+    "ports_nm": {
+      "W0_0": [
+        207,
+        684
+      ],
+      "X0_0": [
+        423,
+        684
+      ],
+      "W0_1": [
+        639,
+        684
+      ],
+      "X0_1": [
+        1287,
+        828
+      ],
+      "W1_0": [
+        1935,
+        732
+      ],
+      "X1_0": [
+        2151,
+        780
+      ],
+      "X1_1": [
+        2367,
+        780
+      ],
+      "W1_1": [
+        3231,
+        972
+      ],
+      "B_0": [
+        4743,
+        828
+      ],
+      "Z0": [
+        7515,
+        636
+      ],
+      "B_1": [
+        7983,
+        876
+      ],
+      "Z1": [
+        11403,
+        636
+      ],
+      "Z2": [
+        12051,
+        588
+      ],
+      "VSS": [
+        27,
+        1116
+      ],
+      "VDD": [
+        81,
+        1164
+      ]
+    },
+    "placement": {
+      "initial_cost_nm": 109404,
+      "final_cost_nm": 95814,
+      "original_pair_indices": [
+        1,
+        0,
+        4,
+        6,
+        8,
+        5,
+        7,
+        3,
+        12,
+        11,
+        14,
+        16,
+        18,
+        17,
+        19,
+        15,
+        10,
+        9,
+        21,
+        20,
+        2,
+        26,
+        25,
+        22,
+        23,
+        24,
+        13,
+        33,
+        32,
+        28,
+        27,
+        29,
+        31,
+        30,
+        53,
+        35,
+        34,
+        36,
+        38,
+        37,
+        45,
+        44,
+        40,
+        43,
+        41,
+        39,
+        42,
+        46,
+        52,
+        51,
+        54,
+        47,
+        48,
+        49,
+        50,
+        55
+      ]
+    },
+    "pair_order": [
+      "U0__I0__MN1",
+      "U0__I0__MN0",
+      "U0__I2__MN5",
+      "U0__I2__MN1",
+      "U0__I2__MN3",
+      "U0__I2__MN0",
+      "U0__I2__MN2",
+      "U0__I2__MN4",
+      "U1__I0__MN1",
+      "U1__I0__MN0",
+      "U1__I2__MN4",
+      "U1__I2__MN0",
+      "U1__I2__MN2",
+      "U1__I2__MN1",
+      "U1__I2__MN3",
+      "U1__I2__MN5",
+      "U0__I3__MN1",
+      "U0__I3__MN0",
+      "U1__I3__MN1",
+      "U1__I3__MN0",
+      "U0__I1__MN0",
+      "U2__MN4",
+      "U2__MN3",
+      "U2__MN0",
+      "U2__MN1",
+      "U2__MN2",
+      "U1__I1__MN0",
+      "U2__MN11",
+      "U2__MN10",
+      "U2__MN6",
+      "U2__MN5",
+      "U2__MN7",
+      "U2__MN9",
+      "U2__MN8",
+      "U6__I1__MN2",
+      "U3__MN1",
+      "U3__MN0",
+      "U3__MN2",
+      "U3__MN4",
+      "U3__MN3",
+      "U3__MN11",
+      "U3__MN10",
+      "U3__MN6",
+      "U3__MN9",
+      "U3__MN7",
+      "U3__MN5",
+      "U3__MN8",
+      "U4__MN0",
+      "U6__I1__MN1",
+      "U6__I1__MN0",
+      "U6__I1__MN3",
+      "U5__MN0",
+      "U6__I0__MN0",
+      "U6__I0__MN1",
+      "U6__I0__MN2",
+      "U7__MN0"
+    ],
+    "net_tracks": {
+      "U0__I0__n1": 0,
+      "W0_0": 2,
+      "U0__n0": 1,
+      "X0_0": 2,
+      "U0__I2__BN": 0,
+      "W0_1": 2,
+      "U0__I2__n1": 3,
+      "U0__I2__p1": 0,
+      "U0__I2__n2": 4,
+      "U0__xn": 2,
+      "X0_1": 5,
+      "U0__I2__AN": 6,
+      "U1__I0__n1": 0,
+      "W1_0": 3,
+      "U1__n0": 3,
+      "X1_0": 4,
+      "U1__I2__AN": 0,
+      "X1_1": 4,
+      "U1__I2__n1": 5,
+      "U1__xn": 7,
+      "U1__I2__p1": 4,
+      "U1__I2__n2": 6,
+      "U1__I2__BN": 0,
+      "W1_1": 8,
+      "PA1": 0,
+      "U0__I3__p1": 4,
+      "PB1": 2,
+      "U1__I3__p1": 4,
+      "PA0": 4,
+      "U2__g2": 1,
+      "B_0": 5,
+      "U2__h2": 6,
+      "NZ_CON": 7,
+      "U2__g1": 1,
+      "U2__h1": 6,
+      "PB0": 8,
+      "U2__g5": 1,
+      "U2__h5": 3,
+      "U2__g4": 6,
+      "U2__h4": 1,
+      "U2__g3": 3,
+      "U2__h3": 4,
+      "NZ_SN": 9,
+      "Z0": 1,
+      "U6__I1__p1": 3,
+      "U3__g1": 4,
+      "U3__h1": 5,
+      "B_1": 6,
+      "NG_CON": 8,
+      "U3__g2": 4,
+      "U3__h2": 5,
+      "U3__g5": 4,
+      "U3__h5": 5,
+      "U3__g4": 9,
+      "U3__h4": 10,
+      "U3__g3": 4,
+      "U3__h3": 0,
+      "NG_SN": 5,
+      "NG_S": 0,
+      "U6__I1__n1": 2,
+      "U6__I1__p2": 5,
+      "NG_C": 4,
+      "Z1": 1,
+      "U6__I0__p1": 2,
+      "U6__I0__p2": 5,
+      "Z2": 0,
+      "U7__h": 2,
+      "VSS": 11,
+      "VDD": 12
+    },
+    "verification": "Generated; DRC/LVS required"
+  }
+}
