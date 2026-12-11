@@ -5,7 +5,7 @@ Arihan Yadav, Abhinav Nandwani, and Jackson Ryan are credited on the three repor
 | Milestone | Report edition | Supporting design files |
 | --- | --- | --- |
 | 1. Gate-level design | [November 13, 2026 · 7 pages](ms1/Group20_ECE555_Milestone1.pdf) | [Word source](ms1/Group20_ECE555_Milestone1.docx), [editable datapath](ms1/Carry-save%20datapath.excalidraw), [schematic and simulation sources](ms1/README.md) |
-| 2. Layout and verification | [December 4, 2026 · 11 pages](ms2/Group20_ECE555_Milestone2_final.pdf) | [Baseline layouts, extraction and simulation evidence](https://github.com/abhinavnandwani/ece555-neuron-design/blob/0c9585a4f847100725669af0cca04367b18ba6b4/milestones/ms2/README.md) |
+| 2. Layout and verification | [December 4, 2026 · 11 pages](ms2/Group20_ECE555_Milestone2_final.pdf) | [Baseline layouts, extraction and simulation evidence](ms2/README.md) |
 | 3. Optimized layout | [December 10, 2026 · 18 pages](ms3/Group20_ECE555_Milestone3.pdf) | [Optimized layouts, extraction and comparison with the baseline](https://github.com/abhinavnandwani/ece555-neuron-design/blob/9bb17a3a4ffaa566c2a63c08df5720bee69fba8d/milestones/ms3/README.md) |
 
 ## Revision history

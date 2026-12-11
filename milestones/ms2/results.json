@@ -1,0 +1,52 @@
+{
+  "milestone": 2,
+  "ready_for_group_review": true,
+  "submitted_to_canvas": false,
+  "circuit_transistors": 112,
+  "drc_cells": 11,
+  "drc_checks_per_cell": 334,
+  "drc_violations": 0,
+  "lvs_correct_cells": 11,
+  "schematic_decks_passed": 38,
+  "neuron_legal_states_passed": 243,
+  "fixed_weight_directed_transitions": 1944,
+  "output_changing_transitions": 816,
+  "extracted_neuron_states_passed": 243,
+  "extraction": {
+    "cell": "NEURON",
+    "lvs_correct": true,
+    "resistor_count": 4425,
+    "capacitor_count": 5814,
+    "mos_count": 112,
+    "warning_count": 6,
+    "error_count": 0,
+    "warnings": [
+      "WARNING: Layer 'SDT' is present as via name in a connect statement but mapped to a conductor layer 'XCALIBRATE__SDT",
+      "WARNING: Layer \"<ENCRYPTED_LAYER_12>\" is mapped but unconnected.",
+      "WARNING: Layer \"Gate\" is mapped but unconnected.",
+      "WARNING: Layer \"fin\" is mapped but unconnected.",
+      "WARNING: Missing/incomplete profile definition for layer <ENCRYPTED_LAYER_12> - layer ignored",
+      "WARNING: Missing/incomplete profile definition for layer fin - layer ignored"
+    ],
+    "netlist_sha256": "5c01a22c23fdf1e00bf98b3c1dee2d5797756416d6e6b7572371248ff009013f"
+  },
+  "timing": {
+    "worst_schematic": {
+      "delay_ps": 39.73508548832523,
+      "launch_s": 4.025e-10,
+      "crossing_s": 4.4223508548832524e-10,
+      "max_step_ps": 0.25,
+      "listing_sha256": "01faf78581663614df49cd16639df3a4ac5a5535be5201b86a192f72f81e5708"
+    },
+    "worst_extracted": {
+      "delay_ps": 142.1218065952051,
+      "launch_s": 4.025e-10,
+      "crossing_s": 5.446218065952051e-10,
+      "max_step_ps": 0.25,
+      "listing_sha256": "6e6ec62abc36220a6d36d314001534d64ea383566c447c5a058dc7331458e00f"
+    }
+  },
+  "report": "output/pdf/ECE555_Milestone2_Layout_Verified.pdf",
+  "native_layout_graphical_capture": "Unavailable license; GDS figures used and labeled",
+  "evidence_screenshots": "Actual X11 terminal display of Calibre report excerpts"
+}
