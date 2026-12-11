@@ -38,14 +38,14 @@ for root in ['sources','tests','build','layout','cadence','runs','evidence']:
   if f.name.endswith(('.cdslck','.cdslck.LCK','.pyc')) or '.cdslck' in f.name:continue
   if f.name in ['SHA256SUMS','artifact_manifest.json','cae-partial.tgz','cae-final.tgz'] or f.suffix in ('.tr0', '.tgz'):continue
   if any(x.startswith('extraction-timeout') for x in rel.parts):continue
+  if 'svdb' in rel.parts or '.cadence' in rel.parts:continue
   files.append(f)
 sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
 record={'milestone':'ECE555 MS2','date':'2026-12-01','ms1_repository_commit':'2f57902123a4c45c011b1691d22449cb3b9902db','files':{str(f.relative_to(r)):sha(f) for f in files},'report_sha256':sha(report)}
 (r/'evidence/artifact_manifest.json').write_text(json.dumps(record,indent=2)+'\n')
 (r/'evidence/SHA256SUMS').write_text(''.join(f'{digest}  {name}\n' for name,digest in record['files'].items()))
 files.extend([r/'evidence/artifact_manifest.json',r/'evidence/SHA256SUMS'])
-for f in ['README.md','PROGRESS.md']:
- if (r/f).exists():files.append(r/f)
+if (r/'README.md').is_file():files.append(r/'README.md')
 archive=repo/'output/ECE555_Milestone2_Supporting_Files.zip'
 with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
  for f in files:z.write(f,'Milestone 2/'+str(f.relative_to(r)))

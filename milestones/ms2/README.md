@@ -2,7 +2,8 @@
 
 Group 20: Arihan Yadav, Abhinav Nandwani, Jackson Ryan. December 1, 2026.
 
-- [Report](Group20_ECE555_Milestone2.pdf)
+- [December 4 report edition](https://github.com/abhinavnandwani/ece555-neuron-design/blob/522c06d081b0de0ff667534d1d63fa14d2650b8c/milestones/ms2/Group20_ECE555_Milestone2_final.pdf)
+- [December 1 baseline report](Group20_ECE555_Milestone2.pdf)
 - [Supporting ZIP](ECE555_Milestone2_Supporting_Files.zip): Cadence library, GDS, CDL, DRC/LVS reports, extraction files, HSPICE results, figures and scripts
 - [Extracted RC netlist](netlist/NEURON.pex.netlist)
 - [GDS for all eleven cells](layout/ms2_cells.gds)
@@ -73,4 +74,4 @@ not run the MS2 EDA simulations.
 
 The circuit source comes from MS1 at commit
 `2f57902123a4c45c011b1691d22449cb3b9902db`. Codex assisted with the MS2 scripts,
-analysis and report preparation. Canvas submission is pending.
+analysis and report preparation.
