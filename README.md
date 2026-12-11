@@ -2,11 +2,19 @@
 
 Fall 2026 ECE555 design project: design, verify, lay out, and optimize a single MLP neuron with multiply-accumulate and activation logic.
 
+## Milestone 3 report and files
+
+The [Milestone 3 report](milestones/ms3/Group20_ECE555_Milestone3.pdf) documents the optimized layout of Group 20's 112-transistor MS1/MS2 neuron. The [supporting package](milestones/ms3/README.md) includes the native Cadence library, layouts, extracted netlist, raw verification and simulation results, comparison data and source scripts.
+
+The final boundary is 12.312 × 1.200 µm, or **14.77440 µm²**: **33.10% smaller** than MS2. Unique extracted capacitance falls from 39.362873 to 34.263472 fF (**12.95%**). Maximum output-changing delay in the full extracted sweep falls from 143.227312 to 125.982207 ps (**12.04%**). Both layouts pass all 243 legal states and 1,944 directed fixed-weight input transitions; all eleven optimized cells pass DRC/LVS.
+
+These measurements use RVT TT at 25 °C, VDD=0.9 V, 1 fF per output and 5 ps ideal PWL inputs. Full sweeps use a 1 ps maximum timestep; selected worst vectors were also rerun at 0.25 ps. The archive includes the unchanged MS2 baseline and is independent of [the open MS2 PR](https://github.com/abhinavnandwani/ece555-neuron-design/pull/4). Canvas submission is separate.
+
 ## Milestone 1 report and sources
 
 The [seven-page Milestone 1 report](milestones/ms1/Group20_ECE555_Milestone1.pdf) documents Group 20's 112-transistor carry-save neuron. The [source package](milestones/ms1/README.md) includes the editable Word report, Excalidraw datapath, Cadence schematic sources, exported netlist, and verification files. Group 20 consists of Arihan Yadav, Abhinav Nandwani, and Jackson Ryan.
 
-## Current experimental result
+## October 16 experiments
 
 **Mirror full adders at 2 NMOS fins / 3 PMOS fins are the leading measured candidate.** The carry-save neuron occupies **6.026400 µm²** (5.022 × 1.200 µm) and has **47.675 ps pre-layout Spectre delay** over all 816 output-changing fixed-weight transitions. A full-history rerun with 1 ps maximum timestep gives 47.647 ps.
 
@@ -32,15 +40,15 @@ Only 14 of the 72 beta-grid points have measured area. The selected layouts cove
 
 Deadlines come from slide 15 of the [project slide deck](specs/F26_ECE555_project.pptx); deliverables come from the [project specification](specs/F26-Project-ECE555.pdf). All dates are in 2026. Each graded milestone is worth 25 points.
 
-Milestone 1 status last reviewed: **November 13, 2026**. Other milestone and experiment statuses below retain the **October 16, 2026** review. Status reflects evidence committed to this repository; “Not documented” does not establish whether work has started or been submitted outside the repo.
+MS3 results were added on December 10, 2026. The MS2 report is in [PR #4](https://github.com/abhinavnandwani/ece555-neuron-design/pull/4); MS1 was reviewed November 13. The older optimization experiments are from October 16. Canvas submission is separate from repository status.
 
 | Milestone | Deadline | Required deliverables / completion criteria | Status | Repository evidence / remaining work |
 | --- | --- | --- | --- | --- |
 | Team sign-up | October 15 | Register the three-student group. | Group 20 | Arihan Yadav, Abhinav Nandwani, and Jackson Ryan. |
 | MS1: Gate-level neuron design | November 13 | Complete the neuron schematic and submit schematics of the neuron and its submodules, such as the multiplier, adders, and multiplexer. | Design and report complete | [Seven-page PDF](milestones/ms1/Group20_ECE555_Milestone1.pdf), editable Word and Excalidraw files, Cadence schematic-generation source, exported netlist, testbench, and [reproduction notes](milestones/ms1/README.md). |
-| MS2: Layout and functionality verification | December 4 | Implement the MS1 neuron layout; verify the neuron netlist at **VDD = 0.9 V**, stating inputs, weights, and expected outputs, including the worst-case input combination. Submit submodule and neuron **DRC/LVS** screenshots and neuron **Calibre extraction** screenshots; back up the extracted netlist. | Experimental evidence available | Experimental layouts, timing measurements and DRC/LVS summaries are available in the [experiment package](experiments/2026-10-16/README.md). The [MS1 package](milestones/ms1/README.md) now includes submodule schematics. Required layout screenshots and the milestone submission are not documented. |
-| MS3: Optimized layout | December 11 | Identify and optimize the critical path and improve layout/routing; discuss possible improvements. Submit updated submodule and neuron DRC/LVS screenshots and neuron Calibre extraction screenshots, compare parasitic capacitances, and report the final design boundary area. | Experimental evidence available | Fourteen experimental boundary areas and sizing comparisons are measured. Layout compaction, RC parasitic comparisons and final optimized implementation remain open. |
-| MS4: Final report and demonstration | December 16 | Test the **extracted neuron netlist at VDD = 0.9 V**, documenting inputs, weights, and expected outputs. Demonstrate correct worst-case output; measure worst-case input-to-output delay **T** and report **f = 1/T**. Prepare the report and demonstration, including design/component explanations, transistor-sizing rationale, and final area. | Not documented | The final report, demonstration evidence, extracted-netlist simulation results, and post-layout timing/frequency measurements are not present. |
+| MS2: Layout and functionality verification | December 4 | Implement the MS1 neuron layout; verify the neuron netlist at **VDD = 0.9 V**, stating inputs, weights, and expected outputs, including the worst-case input combination. Submit submodule and neuron **DRC/LVS** screenshots and neuron **Calibre extraction** screenshots; back up the extracted netlist. | Report and checks in PR #4 | [Report and supporting files](https://github.com/abhinavnandwani/ece555-neuron-design/pull/4): 11 DRC/LVS-clean cells, schematic and extracted 243-case simulations, selected-input timing and extracted netlist backup. |
+| MS3: Optimized layout | December 11 | Identify and optimize the critical path and improve layout/routing; discuss possible improvements. Submit updated submodule and neuron DRC/LVS screenshots and neuron Calibre extraction screenshots, compare parasitic capacitances, and report the final design boundary area. | Report and checks complete | [Report and supporting files](milestones/ms3/README.md): critical-path analysis, 11 DRC/LVS-clean cells, extraction screenshots, capacitance comparison, 14.77440 µm² area, and complete extracted baseline/optimized sweeps. Canvas submission separate. |
+| MS4: Final report and demonstration | December 16 | Test the **extracted neuron netlist at VDD = 0.9 V**, documenting inputs, weights, and expected outputs. Demonstrate correct worst-case output; measure worst-case input-to-output delay **T** and report **f = 1/T**. Prepare the report and demonstration, including design/component explanations, transistor-sizing rationale, and final area. | Extracted measurements available | MS3 includes extracted functional verification, the full fixed-weight delay sweep and selected refined timing runs. The final report, frequency presentation and demonstration remain. |
 
 Submit each graded milestone to its corresponding Canvas submission area as **one readable PDF per group**, as required by the project specification.
 

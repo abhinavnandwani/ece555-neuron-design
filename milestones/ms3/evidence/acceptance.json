@@ -1,0 +1,225 @@
+{
+  "physical": {
+    "INV": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 0.432,
+      "height_um": 0.768,
+      "area_um2": 0.331776,
+      "metal_rectangle_length_um": {
+        "M1": 1.224,
+        "M2": 0.6299999999999999,
+        "M3": 3.5969999999999995,
+        "M4": 0.9500000000000001
+      },
+      "gds_sha256": "45c2a21b310a7787644318c9c245e71f3ed8269c7443bd41e08a6cf77717e5b3"
+    },
+    "NAND2": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 0.648,
+      "height_um": 0.816,
+      "area_um2": 0.528768,
+      "metal_rectangle_length_um": {
+        "M1": 1.8499999999999999,
+        "M2": 1.04,
+        "M3": 6.151999999999999,
+        "M4": 1.7400000000000002
+      },
+      "gds_sha256": "37d90e8e1b1143133715b35fcbf11f3e7ac2a66cb80c611722bc57a7c6eceb8f"
+    },
+    "NOR2": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 0.648,
+      "height_um": 0.816,
+      "area_um2": 0.528768,
+      "metal_rectangle_length_um": {
+        "M1": 1.8499999999999999,
+        "M2": 1.04,
+        "M3": 5.816000000000001,
+        "M4": 1.8120000000000003
+      },
+      "gds_sha256": "4e42f9802396ed535df85a73a6ce9808c2f863f005c243db67bf4506777ff939"
+    },
+    "NOR3": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 0.864,
+      "height_um": 0.864,
+      "area_um2": 0.7464959999999999,
+      "metal_rectangle_length_um": {
+        "M1": 2.4760000000000004,
+        "M2": 1.4499999999999997,
+        "M3": 8.610999999999997,
+        "M4": 2.782
+      },
+      "gds_sha256": "a006b677d698de7be0908612994b04f7605f1fdf35a41f2b3a07318a707a6954"
+    },
+    "XNOR2": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 1.512,
+      "height_um": 1.008,
+      "area_um2": 1.5240960000000001,
+      "metal_rectangle_length_um": {
+        "M1": 4.354,
+        "M2": 2.68,
+        "M3": 18.340000000000003,
+        "M4": 6.416
+      },
+      "gds_sha256": "056d542b673015c8001c6c445ba749c6a41f2c140dab0052934ebe20358af142"
+    },
+    "AOI211": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 1.08,
+      "height_um": 0.912,
+      "area_um2": 0.9849600000000001,
+      "metal_rectangle_length_um": {
+        "M1": 3.1020000000000008,
+        "M2": 1.8599999999999997,
+        "M3": 11.406000000000002,
+        "M4": 3.806
+      },
+      "gds_sha256": "87b90e94ce4abd0ae56c6b3a3c425b7c46d725b4362cf22e96286f1c419746d6"
+    },
+    "TIELO": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 0.432,
+      "height_um": 0.768,
+      "area_um2": 0.331776,
+      "metal_rectangle_length_um": {
+        "M1": 1.224,
+        "M2": 0.6299999999999999,
+        "M3": 3.6929999999999996,
+        "M4": 0.914
+      },
+      "gds_sha256": "876aae9e5568e3ce2d847017abc3df56ff71d66c9406037348d8f7d3646260b4"
+    },
+    "FA_MIRROR": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 2.808,
+      "height_um": 1.056,
+      "area_um2": 2.965248,
+      "metal_rectangle_length_um": {
+        "M1": 8.109999999999998,
+        "M2": 5.140000000000001,
+        "M3": 34.773999999999994,
+        "M4": 17.253999999999998
+      },
+      "gds_sha256": "6a0e4687b180441e645037f6f26b1202d95f54b132a4e684c735311c92b9bdf1"
+    },
+    "MULT2": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 2.592,
+      "height_um": 1.008,
+      "area_um2": 2.612736,
+      "metal_rectangle_length_um": {
+        "M1": 7.483999999999997,
+        "M2": 4.73,
+        "M3": 30.587000000000007,
+        "M4": 12.16
+      },
+      "gds_sha256": "e1f5b8528abc8b4ddeca4131b538168377b602064e0047c6590cfebb75b1e538"
+    },
+    "RELU": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 1.728,
+      "height_um": 1.008,
+      "area_um2": 1.741824,
+      "metal_rectangle_length_um": {
+        "M1": 4.9799999999999995,
+        "M2": 3.0900000000000003,
+        "M3": 20.895000000000007,
+        "M4": 8.725999999999999
+      },
+      "gds_sha256": "5481352356e2a60d7e524a03a0766b5289c111195cfe141c999e397cf6f19612"
+    },
+    "NEURON": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 12.312,
+      "height_um": 1.2,
+      "area_um2": 14.774399999999998,
+      "metal_rectangle_length_um": {
+        "M1": 35.65399999999996,
+        "M2": 23.180000000000014,
+        "M3": 175.2260000000003,
+        "M4": 95.32200000000003
+      },
+      "gds_sha256": "892ec4ab1ce1f6811f9aad878c5f0492b2ed854c06a02bc3892c50a957ec5d1f"
+    }
+  },
+  "simulation": {
+    "baseline-full": {
+      "passed": true,
+      "listings": 28,
+      "netlist_sha256": "5c01a22c23fdf1e00bf98b3c1dee2d5797756416d6e6b7572371248ff009013f"
+    },
+    "optimized-full": {
+      "passed": true,
+      "listings": 28,
+      "netlist_sha256": "553742f11d32f3304a1269110112f19c4c9834c1f5ada568001808642b78d65d"
+    },
+    "refine-baseline-baseline": {
+      "passed": true,
+      "listings": 1,
+      "netlist_sha256": "5c01a22c23fdf1e00bf98b3c1dee2d5797756416d6e6b7572371248ff009013f"
+    },
+    "refine-baseline-baseline-v2": {
+      "passed": true,
+      "listings": 1,
+      "netlist_sha256": "5c01a22c23fdf1e00bf98b3c1dee2d5797756416d6e6b7572371248ff009013f"
+    },
+    "refine-baseline-optimized": {
+      "passed": true,
+      "listings": 1,
+      "netlist_sha256": "5c01a22c23fdf1e00bf98b3c1dee2d5797756416d6e6b7572371248ff009013f"
+    },
+    "refine-optimized-baseline": {
+      "passed": true,
+      "listings": 1,
+      "netlist_sha256": "553742f11d32f3304a1269110112f19c4c9834c1f5ada568001808642b78d65d"
+    },
+    "refine-optimized-optimized": {
+      "passed": true,
+      "listings": 1,
+      "netlist_sha256": "553742f11d32f3304a1269110112f19c4c9834c1f5ada568001808642b78d65d"
+    }
+  },
+  "extraction": {
+    "cell": "NEURON",
+    "lvs_correct": true,
+    "resistor_count": 4204,
+    "capacitor_count": 5458,
+    "mos_count": 112,
+    "warning_count": 6,
+    "error_count": 0,
+    "warnings": [
+      "WARNING: Layer 'SDT' is present as via name in a connect statement but mapped to a conductor layer 'XCALIBRATE__SDT",
+      "WARNING: Layer \"<ENCRYPTED_LAYER_12>\" is mapped but unconnected.",
+      "WARNING: Layer \"Gate\" is mapped but unconnected.",
+      "WARNING: Layer \"fin\" is mapped but unconnected.",
+      "WARNING: Missing/incomplete profile definition for layer <ENCRYPTED_LAYER_12> - layer ignored",
+      "WARNING: Missing/incomplete profile definition for layer fin - layer ignored"
+    ],
+    "netlist_sha256": "553742f11d32f3304a1269110112f19c4c9834c1f5ada568001808642b78d65d"
+  },
+  "passed": true
+}

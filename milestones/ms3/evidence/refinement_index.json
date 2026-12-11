@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "label": "Baseline sweep maximum",
+      "pair": [
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "baseline_dir": "refine-baseline-baseline-v2",
+      "optimized_dir": "refine-optimized-baseline"
+    },
+    {
+      "label": "Optimized sweep maximum",
+      "pair": [
+        [
+          1,
+          -1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          -1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "baseline_dir": "refine-baseline-optimized",
+      "optimized_dir": "refine-optimized-optimized"
+    }
+  ]
+}

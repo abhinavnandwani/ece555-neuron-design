@@ -1,0 +1,15 @@
+test_incomplete_timing_does_not_pass (test_design.EvidenceParser) ... ok
+test_last_crossing_and_window_boundaries (test_design.EvidenceParser) ... ok
+test_rail_margin_missing_and_failed_measurements (test_design.EvidenceParser) ... ok
+test_split_and_repeated_print_tables (test_design.EvidenceParser) ... ok
+test_cadence_export_matches_design (test_design.SourceAndCoverage) ... ok
+test_layout_source_matches_ms1 (test_design.SourceAndCoverage) ... ok
+test_states_and_transition_coverage (test_design.SourceAndCoverage) ... ok
+test_submodule_truth_tables (test_design.SourceAndCoverage) ... ok
+test_m4_tracks_and_neighbor_tips (test_physical.PhysicalEvidence) ... ok
+test_saved_gds_boundary_contains_geometry (test_physical.PhysicalEvidence) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.145s
+
+OK

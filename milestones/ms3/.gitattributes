@@ -1,0 +1,5 @@
+# Preserve generated artifacts byte for byte and omit their text diffs.
+*.pdf binary
+*.zip binary
+*.gds binary
+netlist/*.netlist binary
