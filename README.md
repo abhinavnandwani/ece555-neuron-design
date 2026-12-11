@@ -36,6 +36,8 @@ Only 14 of the 72 beta-grid points have measured area. The selected layouts cove
 
 ## Project milestones and status
 
+[Milestone reports and design history](milestones/README.md) lists the three report PDFs, editable sources, supporting design files, and earlier editions.
+
 Deadlines come from slide 15 of the [project slide deck](specs/F26_ECE555_project.pptx); deliverables come from the [project specification](specs/F26-Project-ECE555.pdf). All dates are in 2026. Each graded milestone is worth 25 points.
 
 MS2 results were added on December 1, 2026. MS1 was reviewed November 13; the optimization experiments are from October 16. Canvas submission is separate from the repository status.
