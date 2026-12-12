@@ -1,0 +1,17 @@
+test_incomplete_timing_does_not_pass (test_design.EvidenceParser.test_incomplete_timing_does_not_pass) ... ok
+test_last_crossing_and_window_boundaries (test_design.EvidenceParser.test_last_crossing_and_window_boundaries) ... ok
+test_rail_margin_missing_and_failed_measurements (test_design.EvidenceParser.test_rail_margin_missing_and_failed_measurements) ... ok
+test_split_and_repeated_print_tables (test_design.EvidenceParser.test_split_and_repeated_print_tables) ... ok
+test_cadence_export_matches_design (test_design.SourceAndCoverage.test_cadence_export_matches_design) ... ok
+test_layout_source_matches_ms1 (test_design.SourceAndCoverage.test_layout_source_matches_ms1) ... ok
+test_states_and_transition_coverage (test_design.SourceAndCoverage.test_states_and_transition_coverage) ... ok
+test_submodule_truth_tables (test_design.SourceAndCoverage.test_submodule_truth_tables) ... ok
+test_m4_tracks_and_neighbor_tips (test_physical.PhysicalEvidence.test_m4_tracks_and_neighbor_tips) ... ok
+test_saved_gds_boundary_contains_geometry (test_physical.PhysicalEvidence.test_saved_gds_boundary_contains_geometry) ... ok
+test_all_rows_and_outer_bounds (test_revision.ReviewChecks.test_all_rows_and_outer_bounds) ... ok
+test_each_receiver_is_independent_and_edges_are_25ps (test_revision.ReviewChecks.test_each_receiver_is_independent_and_edges_are_25ps) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.120s
+
+OK

@@ -1,0 +1,442 @@
+{
+  "baseline": {
+    "area_um2": 22.08384,
+    "width_um": 15.336,
+    "height_um": 1.44,
+    "unique_cap_sum_fF": 39.36287299485,
+    "netlist_sha256": "5c01a22c23fdf1e00bf98b3c1dee2d5797756416d6e6b7572371248ff009013f",
+    "worst": {
+      "deck": "timing_w26",
+      "before": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "after": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "slot": 121,
+      "output_changes": true,
+      "last_crossing_output": "Z0",
+      "delay_ps": 148.07846476187026,
+      "crossing_count": 2
+    },
+    "frequency_GHz": 6.753176443368265,
+    "all_crossings_max": {
+      "deck": "timing_w26",
+      "before": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "after": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "slot": 121,
+      "output_changes": true,
+      "last_crossing_output": "Z0",
+      "delay_ps": 148.07846476187026,
+      "crossing_count": 2
+    },
+    "functional": 243,
+    "transitions": 1944,
+    "output_changing": 816
+  },
+  "optimized": {
+    "area_um2": 3.8659679999999996,
+    "width_um": 12.312,
+    "height_um": 0.314,
+    "unique_cap_sum_fF": 22.607395411490003,
+    "netlist_sha256": "9f3a2e9f88eb268821e5df113aa77afd5287d172067ea4b1d1a7f61a2cce3aaa",
+    "worst": {
+      "deck": "timing_w23",
+      "before": [
+        -1,
+        1,
+        -1,
+        0,
+        1
+      ],
+      "after": [
+        0,
+        1,
+        -1,
+        0,
+        1
+      ],
+      "slot": 5,
+      "output_changes": true,
+      "last_crossing_output": "Z0",
+      "delay_ps": 104.22203319712878,
+      "crossing_count": 1
+    },
+    "frequency_GHz": 9.594900131228194,
+    "all_crossings_max": {
+      "deck": "timing_w23",
+      "before": [
+        -1,
+        1,
+        -1,
+        0,
+        1
+      ],
+      "after": [
+        0,
+        1,
+        -1,
+        0,
+        1
+      ],
+      "slot": 5,
+      "output_changes": true,
+      "last_crossing_output": "Z0",
+      "delay_ps": 104.22203319712878,
+      "crossing_count": 1
+    },
+    "functional": 243,
+    "transitions": 1944,
+    "output_changing": 816
+  },
+  "faster_of_816": 816,
+  "timing_reduction_pct": 29.61702205332046,
+  "setup": {
+    "model": "ASAP7 RVT TT",
+    "VDD_V": 0.9,
+    "temperature_C": 25,
+    "edge_ps": 25,
+    "load": {
+      "kind": "four parallel schematic RVT inverter gates per output",
+      "count": 4,
+      "pmos_fins": 3,
+      "nmos_fins": 2,
+      "length_nm": 20
+    },
+    "max_step_ps": 1
+  },
+  "refined": [
+    {
+      "label": "Baseline sweep maximum",
+      "pair": [
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "baseline": {
+        "pair": [
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            1
+          ]
+        ],
+        "changed_inputs": [
+          "X0_0"
+        ],
+        "delay_ps": 147.3933404876885,
+        "last_output": "Z0",
+        "launch_s": 4.125e-10,
+        "crossing_s": 5.598933404876885e-10,
+        "output_crossings_ps": {
+          "Z2": [],
+          "Z1": [
+            90.70340083039721
+          ],
+          "Z0": [
+            147.3933404876885
+          ]
+        },
+        "probe_crossings_ps": {
+          "PA0": [
+            34.92070763902395
+          ],
+          "PA1": [],
+          "PB0": [],
+          "PB1": [],
+          "NZ_CON": [
+            65.79559059451432
+          ],
+          "NZ_SN": [
+            109.78002308093215
+          ],
+          "NG_CON": [],
+          "NG_SN": [],
+          "NG_C": [],
+          "NG_S": []
+        },
+        "probe_nodes": {
+          "PA0": "N_M47_g",
+          "PA1": "N_M71_g",
+          "PB0": "N_M46_g",
+          "PB1": "N_M70_g",
+          "NZ_CON": "N_M57_g",
+          "NZ_SN": "N_M108_g",
+          "NG_CON": "N_M81_g",
+          "NG_SN": "N_M93_g",
+          "NG_C": "N_M109_g",
+          "NG_S": "N_M107_g"
+        },
+        "max_step_ps": 0.25,
+        "listing_sha256": "cd65a92406354b3ae73db204df1097fb96c968395460325813e2b108199bea36"
+      },
+      "optimized": {
+        "pair": [
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            1
+          ]
+        ],
+        "changed_inputs": [
+          "X0_0"
+        ],
+        "delay_ps": 102.00996920973756,
+        "last_output": "Z0",
+        "launch_s": 4.125e-10,
+        "crossing_s": 5.145099692097376e-10,
+        "output_crossings_ps": {
+          "Z2": [],
+          "Z1": [
+            67.05839084445265
+          ],
+          "Z0": [
+            102.00996920973756
+          ]
+        },
+        "probe_crossings_ps": {
+          "PA0": [
+            25.957118305762645
+          ],
+          "PA1": [],
+          "PB0": [],
+          "PB1": [],
+          "NZ_CON": [
+            48.31599801663199
+          ],
+          "NZ_SN": [
+            72.05738219717547
+          ],
+          "NG_CON": [],
+          "NG_SN": [],
+          "NG_C": [],
+          "NG_S": []
+        },
+        "probe_nodes": {
+          "PA0": "N_M47_g",
+          "PA1": "N_M71_g",
+          "PB0": "N_M46_g",
+          "PB1": "N_M70_g",
+          "NZ_CON": "N_M57_g",
+          "NZ_SN": "N_M108_g",
+          "NG_CON": "N_M81_g",
+          "NG_SN": "N_M93_g",
+          "NG_C": "N_M109_g",
+          "NG_S": "N_M107_g"
+        },
+        "max_step_ps": 0.25,
+        "listing_sha256": "e4a14228a0d493b2a5c71c19defd12eaae653d072fde0e9c2683ec44a04c600a"
+      }
+    },
+    {
+      "label": "Optimized sweep maximum",
+      "pair": [
+        [
+          -1,
+          1,
+          -1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          -1,
+          0,
+          1
+        ]
+      ],
+      "baseline": {
+        "pair": [
+          [
+            -1,
+            1,
+            -1,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            -1,
+            0,
+            1
+          ]
+        ],
+        "changed_inputs": [
+          "X0_1",
+          "X0_0"
+        ],
+        "delay_ps": 146.31806529862976,
+        "last_output": "Z0",
+        "launch_s": 4.125e-10,
+        "crossing_s": 5.588180652986298e-10,
+        "output_crossings_ps": {
+          "Z2": [],
+          "Z1": [],
+          "Z0": [
+            146.31806529862976
+          ]
+        },
+        "probe_crossings_ps": {
+          "PA0": [
+            34.01365268321224
+          ],
+          "PA1": [
+            29.484330859159353
+          ],
+          "PB0": [],
+          "PB1": [],
+          "NZ_CON": [
+            64.16812431229555
+          ],
+          "NZ_SN": [
+            107.60471128151501
+          ],
+          "NG_CON": [],
+          "NG_SN": [
+            62.06349033590241
+          ],
+          "NG_C": [],
+          "NG_S": [
+            78.80727891506876
+          ]
+        },
+        "probe_nodes": {
+          "PA0": "N_M47_g",
+          "PA1": "N_M71_g",
+          "PB0": "N_M46_g",
+          "PB1": "N_M70_g",
+          "NZ_CON": "N_M57_g",
+          "NZ_SN": "N_M108_g",
+          "NG_CON": "N_M81_g",
+          "NG_SN": "N_M93_g",
+          "NG_C": "N_M109_g",
+          "NG_S": "N_M107_g"
+        },
+        "max_step_ps": 0.25,
+        "listing_sha256": "02048301bc154558c0aaa947198f8ca2a8c870e309f14edd4b152967e8991d92"
+      },
+      "optimized": {
+        "pair": [
+          [
+            -1,
+            1,
+            -1,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            -1,
+            0,
+            1
+          ]
+        ],
+        "changed_inputs": [
+          "X0_1",
+          "X0_0"
+        ],
+        "delay_ps": 104.20530822755838,
+        "last_output": "Z0",
+        "launch_s": 4.125e-10,
+        "crossing_s": 5.167053082275584e-10,
+        "output_crossings_ps": {
+          "Z2": [],
+          "Z1": [],
+          "Z0": [
+            104.20530822755838
+          ]
+        },
+        "probe_crossings_ps": {
+          "PA0": [
+            26.244654516239247
+          ],
+          "PA1": [
+            23.465729002267388
+          ],
+          "PB0": [],
+          "PB1": [],
+          "NZ_CON": [
+            49.855237535226784
+          ],
+          "NZ_SN": [
+            73.48573443478128
+          ],
+          "NG_CON": [],
+          "NG_SN": [
+            45.07728134557051
+          ],
+          "NG_C": [],
+          "NG_S": [
+            57.36575645126733
+          ]
+        },
+        "probe_nodes": {
+          "PA0": "N_M47_g",
+          "PA1": "N_M71_g",
+          "PB0": "N_M46_g",
+          "PB1": "N_M70_g",
+          "NZ_CON": "N_M57_g",
+          "NZ_SN": "N_M108_g",
+          "NG_CON": "N_M81_g",
+          "NG_SN": "N_M93_g",
+          "NG_C": "N_M109_g",
+          "NG_S": "N_M107_g"
+        },
+        "max_step_ps": 0.25,
+        "listing_sha256": "673658077f01d86468c4f1c8a5332a1a498c79e053e188cc6de5c02778b19332"
+      }
+    }
+  ]
+}

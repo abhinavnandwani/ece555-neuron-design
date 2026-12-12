@@ -2,11 +2,17 @@
 
 Fall 2026 ECE555 design project: design, verify, lay out, and optimize a single MLP neuron with multiply-accumulate and activation logic.
 
+## Milestone 3 optimized layout
+
+The [December 11 report](milestones/ms3/Group20_ECE555_Milestone3_FO4.pdf) compares the revised 112-transistor neuron with the MS2 extraction at 0.9 V. Both layouts were simulated with 25 ps input edges and four schematic RVT inverter loads per output. The [supporting files](milestones/ms3/README.md) include the full layout screenshot, testbench, extracted netlist, measurements and reproduction steps.
+
+All eleven cells have a 270 nm row height and pass DRC/LVS. The full rectangle including GCut measures **12.312 × 0.314 µm (3.865968 µm²)**. The maximum measured delay fell from 148.078 to **104.222 ps** across 1,944 fixed-weight transitions. This gives **1/T = 9.595 GHz**. The [testbench](milestones/ms3/testbench/path.sp) reproduces the new worst vector at a finer timestep.
+
 ## Milestone 2 report and files
 
 The [December 4 Milestone 2 report](milestones/ms2/Group20_ECE555_Milestone2_final.pdf) covers the layout of the 112-transistor MS1 neuron. All eleven cells pass DRC/LVS, and schematic and extracted simulations pass all 243 legal states at 0.9 V. The [supporting files](milestones/ms2/README.md) include the GDS, extracted RC netlist, simulation results and source scripts.
 
-The layout area is 22.08384 µm². For the selected worst-case schematic input, the 0.25 ps timestep runs give 39.735 ps before extraction and 142.122 ps after extraction. A full extracted timing sweep remains to be done. These measurements use ideal PWL inputs; the older experiments below use input-driver inverters.
+The layout area is 22.08384 µm². For the selected worst-case schematic input, the 0.25 ps timestep runs give 39.735 ps before extraction and 142.122 ps after extraction. The December 11 MS3 report adds a full extracted sweep for both layouts under the corrected FO4 conditions. These measurements use ideal PWL inputs; the older experiments below use input-driver inverters.
 
 ## Milestone 1 report and sources
 
@@ -30,25 +36,25 @@ The [live design report](https://abhinavnandwani.com/ece555-neuron-design/) incl
 
 All 14 layouts have **zero DRC errors across 334 rule checks, LVS CORRECT, and correct extracted MOS connectivity for all 243 legal states**. Their boundaries include routing and physical body taps; testbench input drivers and external load capacitors are excluded. These are regular single-row experimental layouts, not minimum-area implementations.
 
-The common screen uses 103 output-changing transitions. The full history covers 1,944 directed fixed-weight transitions, including 816 output-changing transitions. T × A above combines pre-layout timing with measured physical area. **RC extraction and post-layout timing remain open**, so it is not a final grading result. Mirror 3:3 is only 0.085 ps slower than 2:3 in the 1 ps reruns and has the same measured area. Both remain timing finalists.
+The common screen uses 103 output-changing transitions. The full history covers 1,944 directed fixed-weight transitions, including 816 output-changing transitions. T × A above combines pre-layout timing with measured physical area. **RC extraction and post-layout timing for those October candidates remain open**, so it is not a final grading result. Mirror 3:3 is only 0.085 ps slower than 2:3 in the 1 ps reruns and has the same measured area. Both remain timing finalists.
 
 Only 14 of the 72 beta-grid points have measured area. The selected layouts cover each topology's fastest and slowest screen point and largest old estimated-area corner, extreme fin ratios, and close sizing comparisons. No physical area is assigned to the other 58 points.
 
 ## Project milestones and status
 
-[Milestone reports and design history](milestones/README.md) lists the three report PDFs, editable sources, supporting design files, and earlier editions.
+[Milestone reports and design history](milestones/README.md) lists the report PDFs, editable sources, supporting design files, and earlier editions.
 
 Deadlines come from slide 15 of the [project slide deck](specs/F26_ECE555_project.pptx); deliverables come from the [project specification](specs/F26-Project-ECE555.pdf). All dates are in 2026. Each graded milestone is worth 25 points.
 
-MS2 results were added on December 1, 2026. MS1 was reviewed November 13; the optimization experiments are from October 16. Canvas submission is separate from the repository status.
+The MS3 revision is dated December 11, 2026. MS2 results were added on December 1. MS1 was reviewed November 13; the optimization experiments are from October 16. Canvas submission is separate from the repository status.
 
 | Milestone | Deadline | Required deliverables / completion criteria | Status | Repository evidence / remaining work |
 | --- | --- | --- | --- | --- |
 | Team sign-up | October 15 | Register the three-student group. | Group 20 | Arihan Yadav, Abhinav Nandwani, and Jackson Ryan. |
 | MS1: Gate-level neuron design | November 13 | Complete the neuron schematic and submit schematics of the neuron and its submodules, such as the multiplier, adders, and multiplexer. | Design and report complete | [Seven-page PDF](milestones/ms1/Group20_ECE555_Milestone1.pdf), editable Word and Excalidraw files, Cadence schematic-generation source, exported netlist, testbench, and [reproduction notes](milestones/ms1/README.md). |
 | MS2: Layout and functionality verification | December 4 | Implement the MS1 neuron layout; verify the neuron netlist at **VDD = 0.9 V**, stating inputs, weights, and expected outputs, including the worst-case input combination. Submit submodule and neuron **DRC/LVS** screenshots and neuron **Calibre extraction** screenshots; back up the extracted netlist. | Report and checks complete | [Report and supporting files](milestones/ms2/README.md): 11 DRC/LVS-clean cells, schematic and extracted 243-case simulations, worst-input waveforms, Calibre extraction screenshot and RC netlist backup. |
-| MS3: Optimized layout | December 11 | Identify and optimize the critical path and improve layout/routing; discuss possible improvements. Submit updated submodule and neuron DRC/LVS screenshots and neuron Calibre extraction screenshots, compare parasitic capacitances, and report the final design boundary area. | Experimental evidence available | Fourteen experimental boundary areas and sizing comparisons are measured. Layout compaction, RC parasitic comparisons and final optimized implementation remain open. |
-| MS4: Final report and demonstration | December 16 | Test the **extracted neuron netlist at VDD = 0.9 V**, documenting inputs, weights, and expected outputs. Demonstrate correct worst-case output; measure worst-case input-to-output delay **T** and report **f = 1/T**. Prepare the report and demonstration, including design/component explanations, transistor-sizing rationale, and final area. | Partial measurements | MS2 includes extracted functional simulation and timing for one selected input. The full extracted worst-case sweep, final report, frequency measurement and demonstration remain. |
+| MS3: Optimized layout | December 11 | Identify and optimize the critical path and improve layout/routing; discuss possible improvements. Submit updated submodule and neuron DRC/LVS screenshots and neuron Calibre extraction screenshots, compare parasitic capacitances, and report the final design boundary area. | Revised report and checks complete | [FO4 report and files](milestones/ms3/README.md) include the 270 nm row, full enclosing area, corrected timing sweeps, critical path and updated Calibre results. |
+| MS4: Final report and demonstration | December 16 | Test the **extracted neuron netlist at VDD = 0.9 V**, documenting inputs, weights, and expected outputs. Demonstrate correct worst-case output; measure worst-case input-to-output delay **T** and report **f = 1/T**. Prepare the report and demonstration, including design/component explanations, transistor-sizing rationale, and final area. | Measurements available | The MS3 revision includes FO4 timing, measured output voltages, 1/T and the worst-case deck. The MS4 report and demonstration remain. |
 
 Submit each graded milestone to its corresponding Canvas submission area as **one readable PDF per group**, as required by the project specification.
 
