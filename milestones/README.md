@@ -1,12 +1,12 @@
 # Group 20 neuron reports and design history
 
-Arihan Yadav, Abhinav Nandwani, and Jackson Ryan are credited on the three reports. The history tracks report revisions alongside the underlying circuit and verification work.
+Arihan Yadav, Abhinav Nandwani, and Jackson Ryan are credited on the reports. The history tracks report revisions alongside the underlying circuit and verification work.
 
 | Milestone | Report edition | Supporting design files |
 | --- | --- | --- |
 | 1. Gate-level design | [November 13, 2026 · 7 pages](ms1/Group20_ECE555_Milestone1.pdf) | [Word source](ms1/Group20_ECE555_Milestone1.docx), [editable datapath](ms1/Carry-save%20datapath.excalidraw), [schematic and simulation sources](ms1/README.md) |
 | 2. Layout and verification | [December 4, 2026 · 11 pages](ms2/Group20_ECE555_Milestone2_final.pdf) | [Baseline layouts, extraction and simulation evidence](ms2/README.md) |
-| 3. Optimized layout | [December 10, 2026 · 18 pages](ms3/Group20_ECE555_Milestone3.pdf) | [Optimized layouts, extraction and comparison with the baseline](https://github.com/abhinavnandwani/ece555-neuron-design/blob/9bb17a3a4ffaa566c2a63c08df5720bee69fba8d/milestones/ms3/README.md) |
+| 3. Optimized layout | [December 11, 2026 · 20 pages](ms3/Group20_ECE555_Milestone3_FO4.pdf) | [270 nm layouts, FO4 testbench and measured results](ms3/README.md) |
 
 ## Revision history
 
@@ -19,7 +19,8 @@ Arihan Yadav, Abhinav Nandwani, and Jackson Ryan are credited on the three repor
 | November 13 | Abhinav replaced the expanded report with the seven-page Word export and committed the editable Word and Excalidraw files. | [43afc22](https://github.com/abhinavnandwani/ece555-neuron-design/commit/43afc2201236b23984e0ec2f9a7b5308bff2ee98), [MS1 PR](https://github.com/abhinavnandwani/ece555-neuron-design/pull/3) |
 | December 1 | Arihan committed the [17-page MS2 report](ms2/Group20_ECE555_Milestone2.pdf) and baseline physical-verification package. | [0c9585a](https://github.com/abhinavnandwani/ece555-neuron-design/commit/0c9585a4f847100725669af0cca04367b18ba6b4), [MS2 PR](https://github.com/abhinavnandwani/ece555-neuron-design/pull/4) |
 | December 4 | Jackson Ryan revised the MS2 report to follow the MS1 format. His 11-page edition includes the functional testbench, worst-case transition, extraction summary and per-cell DRC/LVS evidence. | [Revised MS2 PDF](ms2/Group20_ECE555_Milestone2_final.pdf) |
-| December 10 | Arihan committed the MS3 report and optimized-layout package, including the extracted timing comparison with MS2. | [9bb17a3](https://github.com/abhinavnandwani/ece555-neuron-design/commit/9bb17a3a4ffaa566c2a63c08df5720bee69fba8d), [MS3 PR](https://github.com/abhinavnandwani/ece555-neuron-design/pull/5) |
+| December 10 | Arihan committed the [original MS3 report](ms3/Group20_ECE555_Milestone3.pdf) and optimized-layout package, including the extracted timing comparison with MS2. | [9bb17a3](https://github.com/abhinavnandwani/ece555-neuron-design/commit/9bb17a3a4ffaa566c2a63c08df5720bee69fba8d), [MS3 PR](https://github.com/abhinavnandwani/ece555-neuron-design/pull/5) |
+| December 11 | Rebuilt the cells at a 270 nm row height, included the gate cuts in area, and reran both extracted layouts with 25 ps input edges and four RVT inverters per output. | [Revised report](ms3/Group20_ECE555_Milestone3_FO4.pdf), [measurements](ms3/evidence/results.json) |
 
 ## Identifying a report copy
 
@@ -30,4 +31,5 @@ The SHA-256 digests below identify the exact editions linked above. Run `shasum 
 | MS1 | `5b16f7a3a0da74c7b115acf858e89599dbedc65a173a58f8e8fe48704a3957a7` |
 | MS2 · December 4 | `a467ebee63e5e1f8980e4a0622b194181e7edca154079a7128c304f7af44680b` |
 | MS2 · December 1 | `a989b3d4c9799c7624cac781d92f3b01d3e99114bf19e51291c330974df6ff43` |
-| MS3 | `13aa297d915f71f012c6e422437aa68e504f887f3afc2e8fb7df99314533ab36` |
+| MS3 · December 10 | `13aa297d915f71f012c6e422437aa68e504f887f3afc2e8fb7df99314533ab36` |
+| MS3 · December 11 | `dcc6b5160d205b9161887b719c6d485711a8588dcc56ec6b0993bea46b09f3cb` |

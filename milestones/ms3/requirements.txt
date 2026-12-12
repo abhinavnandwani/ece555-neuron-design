@@ -1,0 +1,5 @@
+# Needed for report figures and PDF generation. CAD runs use the CAE course modules.
+numpy>=1.25
+matplotlib>=3.8
+reportlab>=4
+pymupdf>=1.26

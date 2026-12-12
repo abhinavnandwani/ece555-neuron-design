@@ -1,0 +1,6 @@
+*.pdf binary
+*.zip binary
+*.gds binary
+*.png binary
+testbench/neuron_ms1.sp binary
+evidence/transitions.csv -diff

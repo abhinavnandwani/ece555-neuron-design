@@ -1,0 +1,302 @@
+{
+  "physical": {
+    "INV": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 0.432,
+      "height_um": 0.314,
+      "bbox_um": [
+        0.0,
+        -0.022,
+        0.432,
+        0.292
+      ],
+      "cell_height_um": 0.27,
+      "area_um2": 0.135648,
+      "metal_rectangle_length_um": {
+        "M1": 1.473,
+        "M2": 0.228,
+        "M3": 0.196,
+        "M4": 0.17
+      },
+      "gds_sha256": "9cf1aef36acab6712f0beea9a1556a90bbe492d568da5f8f837c6afcfb1c943b"
+    },
+    "NAND2": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 0.648,
+      "height_um": 0.314,
+      "bbox_um": [
+        0.0,
+        -0.022,
+        0.648,
+        0.292
+      ],
+      "cell_height_um": 0.27,
+      "area_um2": 0.20347200000000001,
+      "metal_rectangle_length_um": {
+        "M1": 2.153,
+        "M2": 0.5730000000000001,
+        "M3": 0.267,
+        "M4": 0.26
+      },
+      "gds_sha256": "c13bf17b11722b9b77fa67f9c7d17fc0b416935ae3411cb720896b0c58b178b0"
+    },
+    "NOR2": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 0.648,
+      "height_um": 0.314,
+      "bbox_um": [
+        0.0,
+        -0.022,
+        0.648,
+        0.292
+      ],
+      "cell_height_um": 0.27,
+      "area_um2": 0.20347200000000001,
+      "metal_rectangle_length_um": {
+        "M1": 2.152,
+        "M2": 0.645,
+        "M3": 0.321,
+        "M4": 0.26
+      },
+      "gds_sha256": "3283cb79a0d4d9b98458ce27d9e0ff4efc543f0550ace5730493746cc50dfd4b"
+    },
+    "NOR3": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 0.864,
+      "height_um": 0.314,
+      "bbox_um": [
+        0.0,
+        -0.022,
+        0.864,
+        0.292
+      ],
+      "cell_height_um": 0.27,
+      "area_um2": 0.271296,
+      "metal_rectangle_length_um": {
+        "M1": 2.831,
+        "M2": 0.8460000000000001,
+        "M3": 0.374,
+        "M4": 0.602
+      },
+      "gds_sha256": "fbd8033d64a6e3fd3fef73c0ef924fda35da48d4317b9ae1fd8832b1c5b043e6"
+    },
+    "XNOR2": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 1.512,
+      "height_um": 0.314,
+      "bbox_um": [
+        0.0,
+        -0.022,
+        1.512,
+        0.292
+      ],
+      "cell_height_um": 0.27,
+      "area_um2": 0.474768,
+      "metal_rectangle_length_um": {
+        "M1": 4.906,
+        "M2": 1.9980000000000004,
+        "M3": 1.94,
+        "M4": 2.604
+      },
+      "gds_sha256": "9af18f22aeb38bdd8ef37cf906489df2bd7609caf1104afda7981b8aeb452a76"
+    },
+    "AOI211": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 1.08,
+      "height_um": 0.314,
+      "bbox_um": [
+        0.0,
+        -0.022,
+        1.08,
+        0.292
+      ],
+      "cell_height_um": 0.27,
+      "area_um2": 0.33912000000000003,
+      "metal_rectangle_length_um": {
+        "M1": 3.474,
+        "M2": 1.6230000000000002,
+        "M3": 0.517,
+        "M4": 0.566
+      },
+      "gds_sha256": "26ef515cc71d1625e5897d454dfba2ae570660f7f210a41caa2b3a58c6d44566"
+    },
+    "TIELO": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 0.432,
+      "height_um": 0.314,
+      "bbox_um": [
+        0.0,
+        -0.022,
+        0.432,
+        0.292
+      ],
+      "cell_height_um": 0.27,
+      "area_um2": 0.135648,
+      "metal_rectangle_length_um": {
+        "M1": 1.473,
+        "M2": 0.228,
+        "M3": 0.165,
+        "M4": 0.134
+      },
+      "gds_sha256": "9dafc034e9f0cbf8326b070da1b7bb42424c6d58e781a8a5d79f4efe608adabf"
+    },
+    "FA_MIRROR": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 2.808,
+      "height_um": 0.314,
+      "bbox_um": [
+        0.0,
+        -0.022,
+        2.808,
+        0.292
+      ],
+      "cell_height_um": 0.27,
+      "area_um2": 0.8817119999999999,
+      "metal_rectangle_length_um": {
+        "M1": 8.983,
+        "M2": 4.6419999999999995,
+        "M3": 2.748,
+        "M4": 8.822
+      },
+      "gds_sha256": "d00b0cc46909448bd72b8e320ff36515509b209bd897f76318f65d2f63536e4e"
+    },
+    "MULT2": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 2.592,
+      "height_um": 0.314,
+      "bbox_um": [
+        0.0,
+        -0.022,
+        2.592,
+        0.292
+      ],
+      "cell_height_um": 0.27,
+      "area_um2": 0.8138880000000001,
+      "metal_rectangle_length_um": {
+        "M1": 8.411,
+        "M2": 3.6059999999999994,
+        "M3": 3.262,
+        "M4": 5.4
+      },
+      "gds_sha256": "56e98819d2996effed5348435a3357380c9be3267cd9c97b80ed3ae1dd4871d9"
+    },
+    "RELU": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 1.728,
+      "height_um": 0.314,
+      "bbox_um": [
+        0.0,
+        -0.022,
+        1.728,
+        0.292
+      ],
+      "cell_height_um": 0.27,
+      "area_um2": 0.542592,
+      "metal_rectangle_length_um": {
+        "M1": 5.548,
+        "M2": 2.472,
+        "M3": 2.242,
+        "M4": 4.538
+      },
+      "gds_sha256": "a1bfc1a478f8bc55bf26a675cfd241e24ce266a19fe61871939e522594eb1af6"
+    },
+    "NEURON": {
+      "drc_checks": 334,
+      "drc_errors": 0,
+      "lvs_correct": true,
+      "width_um": 12.312,
+      "height_um": 0.314,
+      "bbox_um": [
+        0.0,
+        -0.022,
+        12.312,
+        0.292
+      ],
+      "cell_height_um": 0.27,
+      "area_um2": 3.8659679999999996,
+      "metal_rectangle_length_um": {
+        "M1": 39.449,
+        "M2": 26.008000000000006,
+        "M3": 15.401,
+        "M4": 52.388
+      },
+      "gds_sha256": "cd8cd5fe7fc5f6792a6eaecc8d057c187dd18a14111fa9e6917021838ba3e79f"
+    }
+  },
+  "simulation": {
+    "baseline-full": {
+      "passed": true,
+      "listings": 28,
+      "netlist_sha256": "5c01a22c23fdf1e00bf98b3c1dee2d5797756416d6e6b7572371248ff009013f"
+    },
+    "blocks": {
+      "passed": true,
+      "listings": 10,
+      "netlist_sha256": "98cc7eb5da5a6d2ff78bf5d1ff82a27bf1755e3369d6927f26ed8a6fa0d7ca1e"
+    },
+    "optimized-full": {
+      "passed": true,
+      "listings": 28,
+      "netlist_sha256": "9f3a2e9f88eb268821e5df113aa77afd5287d172067ea4b1d1a7f61a2cce3aaa"
+    },
+    "refine-baseline-baseline": {
+      "passed": true,
+      "listings": 1,
+      "netlist_sha256": "5c01a22c23fdf1e00bf98b3c1dee2d5797756416d6e6b7572371248ff009013f"
+    },
+    "refine-baseline-optimized": {
+      "passed": true,
+      "listings": 1,
+      "netlist_sha256": "5c01a22c23fdf1e00bf98b3c1dee2d5797756416d6e6b7572371248ff009013f"
+    },
+    "refine-optimized-baseline": {
+      "passed": true,
+      "listings": 1,
+      "netlist_sha256": "9f3a2e9f88eb268821e5df113aa77afd5287d172067ea4b1d1a7f61a2cce3aaa"
+    },
+    "refine-optimized-optimized": {
+      "passed": true,
+      "listings": 1,
+      "netlist_sha256": "9f3a2e9f88eb268821e5df113aa77afd5287d172067ea4b1d1a7f61a2cce3aaa"
+    }
+  },
+  "extraction": {
+    "cell": "NEURON",
+    "lvs_correct": true,
+    "resistor_count": 3515,
+    "capacitor_count": 4167,
+    "mos_count": 112,
+    "warning_count": 6,
+    "error_count": 0,
+    "warnings": [
+      "WARNING: Layer 'SDT' is present as via name in a connect statement but mapped to a conductor layer 'XCALIBRATE__SDT",
+      "WARNING: Layer \"<ENCRYPTED_LAYER_12>\" is mapped but unconnected.",
+      "WARNING: Layer \"Gate\" is mapped but unconnected.",
+      "WARNING: Layer \"fin\" is mapped but unconnected.",
+      "WARNING: Missing/incomplete profile definition for layer <ENCRYPTED_LAYER_12> - layer ignored",
+      "WARNING: Missing/incomplete profile definition for layer fin - layer ignored"
+    ],
+    "netlist_sha256": "9f3a2e9f88eb268821e5df113aa77afd5287d172067ea4b1d1a7f61a2cce3aaa"
+  },
+  "passed": true
+}
