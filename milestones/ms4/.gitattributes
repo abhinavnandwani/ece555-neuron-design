@@ -1,0 +1,6 @@
+*.zip binary
+*.png binary
+demo.html -diff -text linguist-generated=true
+evidence/*.csv -diff -text linguist-generated=true
+runs/worst/*.netlist -diff -text linguist-generated=true
+runs/worst/*.mt0 -diff -text linguist-generated=true
