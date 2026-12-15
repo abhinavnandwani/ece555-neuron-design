@@ -1,0 +1,8 @@
+$DATA1 SOURCE='PrimeSim HSPICE' VERSION='Y-2026.03 linux64' PARAM_COUNT=0
+.TITLE '* ms4 neuron: 2 states, rvt fo4, vdd=0.9 v, 25 ps edges'
+ s0000_z2         s0000_z1         s0000_z0         s0001_z2        
+ s0001_z1         s0001_z0         tp_worst         temper          
+ alter#          
+  1.4214922e-08    2.3934041e-07    2.5140068e-07    7.0122459e-09  
+  2.0840371e-04    8.9983681e-01    1.0422314e-10    2.5000000e+01  
+1               
