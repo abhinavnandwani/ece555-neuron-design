@@ -7,7 +7,7 @@ Arihan Yadav, Abhinav Nandwani, and Jackson Ryan are credited on the reports. Th
 | 1. Gate-level design | [November 13, 2026 · 7 pages](ms1/Group20_ECE555_Milestone1.pdf) | [Word source](ms1/Group20_ECE555_Milestone1.docx), [editable datapath](ms1/Carry-save%20datapath.excalidraw), [schematic and simulation sources](ms1/README.md) |
 | 2. Layout and verification | [December 4, 2026 · 11 pages](ms2/Group20_ECE555_Milestone2_final.pdf) | [Baseline layouts, extraction and simulation evidence](ms2/README.md) |
 | 3. Optimized layout | [December 10, 2026 · 18 pages](ms3/Group20_ECE555_Milestone3.pdf) | [Optimized layouts, extraction and comparison with the baseline](https://github.com/abhinavnandwani/ece555-neuron-design/blob/9bb17a3a4ffaa566c2a63c08df5720bee69fba8d/milestones/ms3/README.md) |
-| 4. Final report and demonstration | [December 14, 2026 · 6 pages](ms4/Group20_ECE555_Milestone4.pdf) | [Complete design ZIP](ms4/Group20_ECE555_Milestone4_Design.zip), [offline demo](ms4/demo.html) and [simulation and physical verification results](ms4/README.md) |
+| 4. Final report and demonstration | [December 14, 2026 · 7 pages](ms4/Group20_ECE555_Milestone4.pdf) | [Complete design ZIP](ms4/Group20_ECE555_Milestone4_Design.zip), [offline demo](ms4/demo.html) and [simulation and physical verification results](ms4/README.md) |
 
 ## Revision history
 
@@ -33,4 +33,4 @@ The SHA-256 digests below identify the exact editions linked above. Run `shasum 
 | MS2 · December 4 | `a467ebee63e5e1f8980e4a0622b194181e7edca154079a7128c304f7af44680b` |
 | MS2 · December 1 | `a989b3d4c9799c7624cac781d92f3b01d3e99114bf19e51291c330974df6ff43` |
 | MS3 | `13aa297d915f71f012c6e422437aa68e504f887f3afc2e8fb7df99314533ab36` |
-| MS4 | `6ff9112a4a7db66f831ade94857685211c069e1d69edc2f4440b7048c7de37da` |
+| MS4 | `759cfc5e1200677235fc58cf4f685ad45ad49b4a18963615200b5b44d48f54f0` |

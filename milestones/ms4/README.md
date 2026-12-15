@@ -1,6 +1,6 @@
 # Group 20 · Final neuron design and demonstration
 
-[Six-page report](Group20_ECE555_Milestone4.pdf) · [Complete design ZIP](Group20_ECE555_Milestone4_Design.zip) · [Offline demonstration](demo.html) · [Verification summary](evidence/summary.json)
+[Seven-page report](Group20_ECE555_Milestone4.pdf) · [Complete design ZIP](Group20_ECE555_Milestone4_Design.zip) · [Offline demonstration](demo.html) · [Verification summary](evidence/summary.json)
 
 The 112-transistor neuron computes **Z = max(0, x₀w₀ + x₁w₁ + b)**. Download `demo.html` and open it in a browser to replay the slowest transition or compare the measured output voltages with the expected code for any legal input. The demo reads the saved HSPICE results and works offline.
 
@@ -12,7 +12,8 @@ The 112-transistor neuron computes **Z = max(0, x₀w₀ + x₁w₁ + b)**. Down
 | p. 3 · Functional tests | [Block truth tables](evidence/blocks.csv) and [neuron voltages](evidence/states.csv) | All 66 block cases passed. Schematic and extracted outputs matched all 243 legal states. |
 | p. 4 · Timing | [Directed transitions](evidence/transitions.csv) and [isolated measurement](runs/worst/refined_timing.json) | All 1,944 transitions settled correctly. The largest measured sweep delay was **104.221 ps**, giving **9.595 GHz**. The 0.25 ps isolated run gave 104.223 ps. |
 | p. 5 · Physical verification | [Layout](evidence/images/NEURON_klayout.png), [cell reports](evidence/images/) and [extraction](evidence/images/extraction_NEURON.png) | All 11 cells passed DRC and LVS. The 270 nm row extends to 314 nm including gate cuts. The full rectangle measures **3.865968 µm²**. Calibre xACT reported zero errors and six layer mapping and profile warnings. |
-| p. 6 · Testbench | [HSPICE deck](runs/worst/path.sp), [RC netlist](runs/worst/NEURON.pex.netlist) and [measurement output](runs/worst/path.mt0) | Each output drives four schematic RVT inverters with three PMOS fins and two NMOS fins. |
+| p. 6 · Cadence Virtuoso | [Full layout](evidence/images/NEURON_virtuoso_layout.png), [routing detail](evidence/images/NEURON_virtuoso_detail.png) and [top-level schematic](evidence/images/NEURON_virtuoso_schematic.png) | Virtuoso Studio IC25.1 opened both NEURON views read-only from the packaged libraries. Pin text is hidden in the layout viewer for clarity. |
+| p. 7 · Testbench | [HSPICE deck](runs/worst/path.sp), [RC netlist](runs/worst/NEURON.pex.netlist) and [measurement output](runs/worst/path.mt0) | Each output drives four schematic RVT inverters with three PMOS fins and two NMOS fins. |
 
 The timing sweep used the extracted RVT neuron at 0.9 V, TT and 25 °C with simultaneous 25 ps edges. For each of the 27 fixed weight and bias settings, it covered all 72 directed changes between distinct input pairs. Delay runs from the input midpoint to the last 0.45 V output crossing. Of the 1,128 transitions with unchanged output codes, 26 had a temporary crossing. The latest returned to the correct code at 102.852 ps.
 
